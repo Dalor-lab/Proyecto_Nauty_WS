@@ -1,0 +1,39 @@
+[0.425s] Invoking command in '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz': PYTHONPATH=/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/build --no-deps symlink_data
+[0.600s] running develop
+[0.716s] running egg_info
+[0.717s] creating nauty_gz.egg-info
+[0.717s] writing nauty_gz.egg-info/PKG-INFO
+[0.717s] writing dependency_links to nauty_gz.egg-info/dependency_links.txt
+[0.717s] writing entry points to nauty_gz.egg-info/entry_points.txt
+[0.717s] writing requirements to nauty_gz.egg-info/requires.txt
+[0.717s] writing top-level names to nauty_gz.egg-info/top_level.txt
+[0.717s] writing manifest file 'nauty_gz.egg-info/SOURCES.txt'
+[0.718s] reading manifest file 'nauty_gz.egg-info/SOURCES.txt'
+[0.719s] writing manifest file 'nauty_gz.egg-info/SOURCES.txt'
+[0.720s] running build_ext
+[0.720s] Creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/python3.10/site-packages/nauty-gz.egg-link (link to .)
+[0.720s] Installing esp32_bridge script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+[0.720s] Installing nauty_controller script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+[0.720s] Installing nauty_master script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+[0.720s] Installing nauty_teleop script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+[0.721s] 
+[0.721s] Installed /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz
+[0.721s] running symlink_data
+[0.721s] creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index
+[0.721s] creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index/resource_index
+[0.721s] creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index/resource_index/packages
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/resource/nauty_gz -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index/resource_index/packages
+[0.721s] creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/launch
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/launch/nauty_launch.py -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/launch
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/launch/nauty_with_esp32.launch.py -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/launch
+[0.721s] creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/worlds
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/worlds/underwater.sdf -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/worlds
+[0.721s] creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models
+[0.721s] creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/model.config -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/model.sdf -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/base_link.STL -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+[0.721s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/Direccion_Link.STL -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+[0.722s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/Helice_Link.STL -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+[0.722s] symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/package.xml -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz
+[0.742s] Invoked command in '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz' returned '0': PYTHONPATH=/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/build --no-deps symlink_data

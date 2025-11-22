@@ -1,0 +1,1 @@
+/home/dalor/Downloads/Nauty_Gazebo_WS/src/nauty_gz/launch/nauty_with_esp32.launch.py

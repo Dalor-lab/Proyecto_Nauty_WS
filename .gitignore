@@ -1,0 +1,23 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Backups
+*~
+*.bak
+*.backup
+
+# IDE
+.vscode/
+.idea/
+
+# Otros
+*.swp
+.DS_Store

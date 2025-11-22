@@ -1,0 +1,9 @@
+source;share/nauty_gz/hook/pythonpath.ps1
+source;share/nauty_gz/hook/pythonpath.dsv
+source;share/nauty_gz/hook/pythonpath.sh
+source;share/nauty_gz/hook/ament_prefix_path.ps1
+source;share/nauty_gz/hook/ament_prefix_path.dsv
+source;share/nauty_gz/hook/ament_prefix_path.sh
+source;../../build/nauty_gz/share/nauty_gz/hook/pythonpath_develop.ps1
+source;../../build/nauty_gz/share/nauty_gz/hook/pythonpath_develop.dsv
+source;../../build/nauty_gz/share/nauty_gz/hook/pythonpath_develop.sh

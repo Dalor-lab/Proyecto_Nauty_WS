@@ -1,0 +1,37 @@
+running develop
+running egg_info
+creating nauty_gz.egg-info
+writing nauty_gz.egg-info/PKG-INFO
+writing dependency_links to nauty_gz.egg-info/dependency_links.txt
+writing entry points to nauty_gz.egg-info/entry_points.txt
+writing requirements to nauty_gz.egg-info/requires.txt
+writing top-level names to nauty_gz.egg-info/top_level.txt
+writing manifest file 'nauty_gz.egg-info/SOURCES.txt'
+reading manifest file 'nauty_gz.egg-info/SOURCES.txt'
+writing manifest file 'nauty_gz.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/python3.10/site-packages/nauty-gz.egg-link (link to .)
+Installing esp32_bridge script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+Installing nauty_controller script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+Installing nauty_master script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+Installing nauty_teleop script to /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/nauty_gz
+
+Installed /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz
+running symlink_data
+creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index
+creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index/resource_index
+creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index/resource_index/packages
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/resource/nauty_gz -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/ament_index/resource_index/packages
+creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/launch
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/launch/nauty_launch.py -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/launch
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/launch/nauty_with_esp32.launch.py -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/launch
+creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/worlds
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/worlds/underwater.sdf -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/worlds
+creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models
+creating /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/model.config -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/model.sdf -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/base_link.STL -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/Direccion_Link.STL -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/models/nauty/Helice_Link.STL -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/models/nauty
+symbolically linking /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/package.xml -> /home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz

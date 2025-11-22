@@ -1,0 +1,357 @@
+[0.069s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.069s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7900f0331570>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7900f0331060>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7900f0331060>>)
+[0.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.184s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/dalor/Downloads/Nauty_Gazebo_WS'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'ignore'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'ignore_ament_install'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extensions ['colcon_pkg']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'colcon_pkg'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extensions ['colcon_meta']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'colcon_meta'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extensions ['ros']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'ros'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extensions ['cmake', 'python']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'cmake'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'python'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extensions ['python_setup_py']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino) by extension 'python_setup_py'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extensions ['cmake', 'python']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'cmake'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'python'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extensions ['python_setup_py']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U) by extension 'python_setup_py'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extensions ['cmake', 'python']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'cmake'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'python'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extensions ['python_setup_py']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_Img) by extension 'python_setup_py'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'ros'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extensions ['cmake', 'python']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'cmake'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extensions ['python_setup_py']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32U_con_TFT) by extension 'python_setup_py'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'ros'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extensions ['cmake', 'python']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'cmake'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extensions ['python_setup_py']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_ESP32_Nauty) by extension 'python_setup_py'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Codigo_Nauty_Maestro_DetectorPCA) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESP32U_Control_Directo) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/ESPCAM_Streaming) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'ros'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NAUTY MODELO) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'ros'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyCAM) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'ros'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extensions ['cmake', 'python']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'cmake'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'python'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extensions ['python_setup_py']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/NautyControlFInal) by extension 'python_setup_py'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'ros'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extensions ['cmake', 'python']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'cmake'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'python'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extensions ['python_setup_py']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Control_Completo) by extension 'python_setup_py'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'ros'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extensions ['cmake', 'python']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'cmake'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'python'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extensions ['python_setup_py']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_ESP32CAM) by extension 'python_setup_py'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'ignore_ament_install'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extensions ['colcon_pkg']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'colcon_pkg'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extensions ['colcon_meta']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'ros'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extensions ['cmake', 'python']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'cmake'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'python'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extensions ['python_setup_py']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Completo) by extension 'python_setup_py'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'ignore_ament_install'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extensions ['colcon_pkg']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'colcon_pkg'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extensions ['colcon_meta']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'ros'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extensions ['cmake', 'python']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'cmake'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'python'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extensions ['python_setup_py']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Maestro_Servo_Directo) by extension 'python_setup_py'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extensions ['colcon_pkg']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'colcon_pkg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extensions ['colcon_meta']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'colcon_meta'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extensions ['ros']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'ros'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extensions ['cmake', 'python']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'cmake'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'python'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extensions ['python_setup_py']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(Arduino/Nauty_Visual_Test) by extension 'python_setup_py'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/nauty_gz) by extension 'ros'
+[0.202s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nauty_gz' with type 'ros.ament_python' and name 'nauty_gz'
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.223s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.223s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/dalor/Downloads/Nauty_Gazebo_WS/install
+[0.224s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/dalor/Documents/Nauty_Gazebo_WS/install
+[0.225s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 356 installed packages in /opt/ros/humble
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'cmake_target' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'cmake_clean_first' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'cmake_force_configure' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'ament_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'nauty_gz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.255s] DEBUG:colcon.colcon_core.verb:Building package 'nauty_gz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz', 'merge_install': False, 'path': '/home/dalor/Downloads/Nauty_Gazebo_WS/src/nauty_gz', 'symlink_install': True, 'test_result_base': None}
+[0.256s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.256s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.256s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/dalor/Downloads/Nauty_Gazebo_WS/src/nauty_gz' with build type 'ament_python'
+[0.257s] Level 1:colcon.colcon_core.shell:create_environment_hook('nauty_gz', 'ament_prefix_path')
+[0.258s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.258s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/hook/ament_prefix_path.ps1'
+[0.259s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/hook/ament_prefix_path.dsv'
+[0.259s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/hook/ament_prefix_path.sh'
+[0.259s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.259s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.436s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/dalor/Downloads/Nauty_Gazebo_WS/src/nauty_gz'
+[0.437s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.437s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz': PYTHONPATH=/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/build --no-deps symlink_data
+[0.998s] Level 1:colcon.colcon_core.shell:create_environment_hook('nauty_gz', 'pythonpath_develop')
+[0.998s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/share/nauty_gz/hook/pythonpath_develop.ps1'
+[0.999s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz' returned '0': PYTHONPATH=/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/build --no-deps symlink_data
+[0.999s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/share/nauty_gz/hook/pythonpath_develop.dsv'
+[0.999s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/share/nauty_gz/hook/pythonpath_develop.sh'
+[1.031s] Level 1:colcon.colcon_core.environment:checking '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz' for CMake module files
+[1.032s] Level 1:colcon.colcon_core.environment:checking '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz' for CMake config files
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/bin'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/pkgconfig/nauty_gz.pc'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/lib/python3.10/site-packages'
+[1.033s] Level 1:colcon.colcon_core.shell:create_environment_hook('nauty_gz', 'pythonpath')
+[1.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/hook/pythonpath.ps1'
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/hook/pythonpath.dsv'
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/hook/pythonpath.sh'
+[1.034s] Level 1:colcon.colcon_core.environment:checking '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/bin'
+[1.034s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nauty_gz)
+[1.034s] INFO:colcon.colcon_core.shell:Creating package script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/package.ps1'
+[1.036s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/package.dsv'
+[1.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/package.sh'
+[1.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/package.bash'
+[1.043s] INFO:colcon.colcon_core.shell:Creating package script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/nauty_gz/package.zsh'
+[1.044s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dalor/Downloads/Nauty_Gazebo_WS/install/nauty_gz/share/colcon-core/packages/nauty_gz)
+[1.044s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.045s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.045s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.045s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.048s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.048s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.048s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.057s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.057s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/local_setup.ps1'
+[1.058s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/dalor/Downloads/Nauty_Gazebo_WS/install/_local_setup_util_ps1.py'
+[1.059s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/setup.ps1'
+[1.059s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/local_setup.sh'
+[1.060s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/dalor/Downloads/Nauty_Gazebo_WS/install/_local_setup_util_sh.py'
+[1.060s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/setup.sh'
+[1.061s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/local_setup.bash'
+[1.061s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/setup.bash'
+[1.061s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/local_setup.zsh'
+[1.062s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dalor/Downloads/Nauty_Gazebo_WS/install/setup.zsh'

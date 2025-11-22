@@ -1,0 +1,106 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="nauty">
+    
+    <link name="base_link">
+      <pose>0 0 0 0 0 0</pose>
+      <inertial>
+        <mass>2.0</mass>
+        <inertia>
+          <ixx>0.01</ixx>
+          <iyy>0.01</iyy>
+          <izz>0.01</izz>
+        </inertia>
+      </inertial>
+      
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://nauty/base_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.2 0.4 0.8 1</ambient>
+          <diffuse>0.2 0.4 0.8 1</diffuse>
+        </material>
+      </visual>
+      
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.4 0.2 0.1</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+    
+    <link name="direccion_link">
+      <pose relative_to="base_link">-0.23745 0 -0.02 3.1416 0 0</pose>
+      <inertial>
+        <mass>0.1</mass>
+        <inertia>
+          <ixx>0.0001</ixx>
+          <iyy>0.0001</iyy>
+          <izz>0.0001</izz>
+        </inertia>
+      </inertial>
+      
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://nauty/Direccion_Link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.8 0.8 0.8 1</ambient>
+          <diffuse>0.9 0.9 0.9 1</diffuse>
+        </material>
+      </visual>
+    </link>
+    
+    <joint name="direccion_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>direccion_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-2.0</lower>
+          <upper>2.0</upper>
+        </limit>
+      </axis>
+    </joint>
+    
+    <link name="helice_link">
+      <pose relative_to="direccion_link">0.031752 -0.0017401 0.1165 1.5708 0.34336 -1.6255</pose>
+      <inertial>
+        <mass>0.05</mass>
+        <inertia>
+          <ixx>0.0001</ixx>
+          <iyy>0.0001</iyy>
+          <izz>0.0001</izz>
+        </inertia>
+      </inertial>
+      
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://nauty/Helice_Link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.3 0.5 0.9 1</ambient>
+          <diffuse>0.4 0.6 1.0 1</diffuse>
+        </material>
+      </visual>
+    </link>
+    
+    <joint name="helice_joint" type="revolute">
+      <parent>direccion_link</parent>
+      <child>helice_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>
+    
+  </model>
+</sdf>

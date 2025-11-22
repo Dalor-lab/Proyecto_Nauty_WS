@@ -1,0 +1,1 @@
+/home/dalor/Downloads/Nauty_Gazebo_WS/build/nauty_gz/launch/nauty_launch.py

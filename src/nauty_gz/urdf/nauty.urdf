@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="EnsambleNauty_R_V2">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.056881 -2.5119E-05 -0.0012976" rpy="0 0 0" />
+      <mass value="0.66447" />
+      <inertia ixx="0.00076939" ixy="1.1452E-07" ixz="-5.4785E-07" iyy="0.0032759" iyz="2.8091E-08" izz="0.003641" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dalor/Documents/Nauty_Gazebo_WS_V2/src/nauty_gz/models/nauty/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dalor/Documents/Nauty_Gazebo_WS_V2/src/nauty_gz/models/nauty/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <link name="Direccion_Link">
+    <inertial>
+      <origin xyz="0.031752 -0.0017401 0.057838" rpy="0 0 0" />
+      <mass value="0.022178" />
+      <inertia ixx="3.0854E-05" ixy="-2.5029E-07" ixz="3.9527E-07" iyy="3.8003E-05" iyz="-2.0551E-06" izz="2.5621E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dalor/Documents/Nauty_Gazebo_WS_V2/src/nauty_gz/models/nauty/Direccion_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dalor/Documents/Nauty_Gazebo_WS_V2/src/nauty_gz/models/nauty/Direccion_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="Direccion_Joint" type="continuous">
+    <origin xyz="-0.23745 0 -0.02" rpy="3.1416 0 0" />
+    <parent link="base_link" />
+    <child link="Direccion_Link" />
+    <axis xyz="0 0 1" />
+  </joint>
+  
+  <link name="Helice_Link">
+    <inertial>
+      <origin xyz="-6.9389E-18 0.0051166 -0.012556" rpy="0 0 0" />
+      <mass value="0.0092593" />
+      <inertia ixx="4.4398E-06" ixy="-3.1781E-22" ixz="-3.8164E-22" iyy="4.7181E-06" iyz="1.6349E-07" izz="2.1068E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dalor/Documents/Nauty_Gazebo_WS_V2/src/nauty_gz/models/nauty/Helice_Link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/dalor/Documents/Nauty_Gazebo_WS_V2/src/nauty_gz/models/nauty/Helice_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="Helice_Joint" type="continuous">
+    <origin xyz="0.031752 -0.0017401 0.1165" rpy="1.5708 0.34336 -1.6255" />
+    <parent link="Direccion_Link" />
+    <child link="Helice_Link" />
+    <axis xyz="0 0 1" />
+  </joint>
+</robot>

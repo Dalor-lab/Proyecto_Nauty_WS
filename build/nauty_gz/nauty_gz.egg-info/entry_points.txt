@@ -1,0 +1,6 @@
+[console_scripts]
+esp32_bridge = nauty_gz.esp32_bridge:main
+nauty_controller = nauty_gz.nauty_controller:main
+nauty_master = nauty_gz.nauty_master_controller:main
+nauty_teleop = nauty_gz.nauty_teleop:main
+
